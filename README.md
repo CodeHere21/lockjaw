@@ -1,4 +1,4 @@
-# Lockjaw
+# Lockjaw: website blocker
 
 A website blocker for Android. Turn blocking on, add the sites you want blocked (or whole
 categories like Shopping or Social media), and turning it off again needs your password.
@@ -11,6 +11,12 @@ categories like Shopping or Social media), and turning it off again needs your p
 - **Always-on VPN** (optional): Android restarts Lockjaw automatically and blocks internet without it.
 
 Everything stays on your phone. There is no server, account, ads, or tracking.
+
+## Why "Lockjaw"?
+
+A lockjaw grip clamps shut and holds on. Once you switch blocking on, Lockjaw bites down on the sites
+you've chosen and won't let go until you enter your password. Adding sites or turning blocking on is
+instant. Letting go takes a deliberate choice, which is exactly the moment of pause that breaks an impulse.
 
 ## How it works
 
