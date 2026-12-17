@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Lockjaw</string>
+    <string name="admin_description">Stops Lockjaw from being uninstalled until you turn off uninstall protection in the app (which needs your password).</string>
+    <string name="admin_disable_warning">Turning this off lets Lockjaw be uninstalled, which removes your website blocking.</string>
+</resources>
